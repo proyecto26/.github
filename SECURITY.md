@@ -2,7 +2,7 @@
 
 The `Proyecto 26` team and community take security bugs seriously. We welcome good-faith security research, and we appreciate your efforts to disclose your findings responsibly.
 
-This file is the default for every repository in the [`proyecto26`](https://github.com/proyecto26) organization. If the affected repository has its own `SECURITY.md`, follow that file first.
+This file is the default for every repository in the [`proyecto26`](https://github.com/proyecto26) organization. If the affected repository has its own `SECURITY.md`, follow that file first. This file states the terms that apply to people who report vulnerabilities to us.
 
 ## Reporting a Vulnerability 🐞
 
@@ -10,7 +10,7 @@ Please report suspected vulnerabilities **privately**, through one of these chan
 
 1. **Email:** [security@proyecto26.com](mailto:security@proyecto26.com). This channel works for every project.
 2. **GitHub private vulnerability reporting:** if the affected repository shows a **Report a vulnerability** button under its **Security** tab, you can use it.
-3. **Tidelift:** some of our projects are covered by Tidelift. If the README of the affected project says so, you can also use the [Tidelift security contact](https://tidelift.com/security). We remain responsible for the fix and for the timeframes below.
+3. **Tidelift:** some of our projects are covered by Tidelift. If the README of the affected project says so, you can also use the [Tidelift security contact](https://tidelift.com/security). We remain responsible for handling your report as described in this file.
 
 Please do not report vulnerabilities through public issues, pull requests, discussions, Discord or social media, because that could expose users before a fix is available.
 
@@ -52,20 +52,20 @@ Reports do not need to be perfect. We will ask if we need more information.
 
 Proyecto 26 is a small team and does not have 24x7 coverage. Reports are monitored on business days and on a best-effort basis outside them.
 
-| Step | Timeframe |
+| Step | What to expect |
 |---|---|
-| Acknowledge your report | Within 3 business days of receipt |
-| Initial assessment, with a first severity rating | Within 10 business days of receipt |
-| Fix for a confirmed vulnerability, from confirmation | Critical 7 days; High 30 days; Medium 90 days; Low in the next planned release, or accepted with a recorded reason |
-| Coordinated public disclosure | Target of 90 days from the report |
+| Acknowledge your report | We aim to reply within 3 business days of receipt |
+| Initial assessment, with a first severity rating | We aim to complete it within 10 business days of receipt |
+| Fix for a confirmed vulnerability | Prioritized by severity; we do not publish fixed deadlines |
+| Coordinated public disclosure | 90 calendar days after we receive your report, unless we publish the fix earlier or agree a different date with you in writing |
 
-After the initial assessment we will keep you informed of progress and tell you when the fix is released. If we decline a report, we will explain why. Where a fix depends on an upstream project or another party, we will tell you and apply the available mitigations within the fix timeframes above.
+After the initial assessment we will keep you informed of progress and tell you when the fix is released. If we decline a report, we will explain why. Where a fix depends on an upstream project or another party, we will tell you and apply the mitigations that are available.
 
-A fix timeframe can be exceeded only as an exception that is approved and recorded with its reason, and we will tell you if that happens. Changing the disclosure date, as described below, does not change the fix timeframes.
+The reply and assessment times are targets, not guarantees. The disclosure date below does not depend on them, or on whether a fix exists.
 
 ## Coordinated Disclosure 📢
 
-- Please keep the details confidential until the earliest of: (a) our publication of a security advisory or release note for the fix, (b) the coordinated disclosure date, which is a target of 90 days from your report, or (c) another date that we agree with you in writing.
+- Please keep the details confidential until the earlier of: (a) our publication of a security advisory or release note for the fix, and (b) the coordinated disclosure date. The coordinated disclosure date is 90 calendar days after we receive your report, whether or not a fix is available. If we agree a different date with you in writing, that agreed date replaces the 90-day date. Publishing on or after the earlier of (a) and (b) does not affect the safe harbor below.
 - The date can be shortened by agreement when a fix is ready, or extended by agreement when the fix is complex or depends on a third party. If a vulnerability is already being actively exploited, we will coordinate with you to disclose sooner.
 - When a fix is released we publish a security advisory or release note with the affected versions, the fixed version and mitigation guidance. Where a public vulnerability identifier is appropriate, we request one.
 - Where a vulnerability also affects other projects, vendors or clients, we inform them before publication, in a way that limits early exposure.
