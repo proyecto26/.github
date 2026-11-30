@@ -43,9 +43,27 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
-When an incident does occur, it is important to report it promptly. To report a possible violation, write privately to the Proyecto 26 Community Moderators at [jd@proyecto26.com](mailto:jd@proyecto26.com). Please do not report a possible violation in a public issue, discussion or chat channel, so that the people involved are protected.
+When an incident does occur, it is important to report it promptly. To report a possible violation, you can reach the Proyecto 26 team through any of the following channels:
 
-That mailbox is read by the maintainer of Proyecto 26. We have not yet published a separate, independent contact for a concern that involves that person. Until we do, if your concern involves them, or you prefer not to write to that mailbox, please use the reporting tools of the platform where the incident happened, for example [GitHub's abuse reporting](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) or the reporting tools of Discord. Those platforms apply their own rules, not this Code of Conduct.
+**Online:**
+- 🐛 [GitHub Discussions](https://github.com/proyecto26/community/discussions) — preferred for community-visible issues
+- 💬 [Discord #sponsor-support](https://discord.gg/MvBK46bC33) — for real-time communication
+- 🌐 [Contact Form](https://proyecto26.com/contact) — for general inquiries
+
+**Email:**
+
+| Purpose | Address |
+|---|---|
+| General contact | [contact@proyecto26.com](mailto:contact@proyecto26.com) |
+| Support | [support@proyecto26.com](mailto:support@proyecto26.com) |
+| Security concerns | [security@proyecto26.com](mailto:security@proyecto26.com) |
+| Legal matters | [legal@proyecto26.com](mailto:legal@proyecto26.com) |
+| Human resources | [hr@proyecto26.com](mailto:hr@proyecto26.com) |
+| Feedback | [feedback@proyecto26.com](mailto:feedback@proyecto26.com) |
+| Partnerships | [partners@proyecto26.com](mailto:partners@proyecto26.com) |
+| Sponsorships | [sponsors@proyecto26.com](mailto:sponsors@proyecto26.com) |
+| Help | [help@proyecto26.com](mailto:help@proyecto26.com) |
+| Info | [info@proyecto26.com](mailto:info@proyecto26.com) |
 
 To report a security vulnerability, do not use this process. Follow the `SECURITY.md` of the affected repository or, if it has none, the organization's default [Security Policy](SECURITY.md).
 

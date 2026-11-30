@@ -8,7 +8,7 @@ This file is the default for every repository in the [`proyecto26`](https://gith
 
 Please report suspected vulnerabilities **privately**, through one of these channels:
 
-1. **Email:** [jd@proyecto26.com](mailto:jd@proyecto26.com). This channel works for every project.
+1. **Email:** [security@proyecto26.com](mailto:security@proyecto26.com). This channel works for every project.
 2. **GitHub private vulnerability reporting:** if the affected repository shows a **Report a vulnerability** button under its **Security** tab, you can use it.
 3. **Tidelift:** some of our projects are covered by Tidelift. If the README of the affected project says so, you can also use the [Tidelift security contact](https://tidelift.com/security). We remain responsible for the fix and for the timeframes below.
 
